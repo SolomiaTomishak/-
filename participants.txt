@@ -1,0 +1,8 @@
+Coach 15 Oksana Italy 100 Swimming 3
+Athlete 4 Oleksii Ukraine 97 Basketball 21
+Athlete 1 Andrii Ukraine 95 Football 20
+Coach 5 Petro Ukraine 90 Athletics 15
+Athlete 2 Ivan Poland 88 Boxing 22
+Team 8 Eagles Germany 87 9 Max
+Coach 6 John USA 85 Swimming 12
+Team 7 Vasyl Ukraine 44 11 Oleksii
